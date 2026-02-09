@@ -1,0 +1,56 @@
+.fondo {
+    width: 100%;
+    height: 100vh;
+    background-image: url("Imgs/Meowl.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.fondo h1 {
+    color: rgb(0, 0, 0);
+    font-size: 3em;
+    margin-bottom: 350px;
+}
+
+.YesOrNo {
+  margin-top: 60px;
+}
+
+.YesOrNo .btn1{
+    font-size: 3em;
+    padding: 12px 40px;
+    background-color: #ff6fae;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-right: 20px;
+    transition: transform 0.2s, background-color 0.2s;
+    position: relative;
+}
+
+.YesOrNo .btn1:hover {
+    background-color: #ff4f9a;
+    transform: scale(1.05);
+}
+
+.YesOrNo .btn2 {
+    font-size: 2.5em;
+    padding: 12px 40px;
+    background-color: #e0e0e0;
+    color: #333;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.YesOrNo .btn2:hover {
+    background-color: #a3a3a3;
+    transform: translateX(50px) translateY(-40px);
+}
